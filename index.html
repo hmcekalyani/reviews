@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>We Value Your Thoughts</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 20px; background: #f9f9f9; }
+    h2 { color: #333; }
+    .qr { margin: 20px auto; }
+    .msg-box { margin: 15px auto; padding: 12px; border: 1px solid #ddd; border-radius: 8px; max-width: 600px; background: #fff; }
+    .btn { background: #25D366; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; margin-top: 8px; }
+    .review-btn { background: #4285F4; display: inline-block; margin: 20px 0; text-decoration: none; padding: 10px 20px; border-radius: 6px; color: white; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <h2>We value your thoughts! 💫</h2>
+  <p>
+    Every smile, every memory, and every experience adds to the heart of our college.<br/>
+    By sharing a review, you help spread that positivity and let others see the joy we create together.
+  </p>
+
+  <!-- Google Review Button -->
+  <a class="review-btn" target="_blank" href="https://search.google.com/local/writereview?placeid=ChIJ3Rm40T-_-DkRUOfFah2e-Dc">
+    👉 Write a Google Review
+  </a>
+
+  <!-- QR Code -->
+  <div class="qr">
+    <img src="36410c4e-2919-4442-a9ab-573650452312 (2).png" alt="QR Code" width="250">
+  </div>
+
+  <h3>Or copy a message below:</h3>
+
+  <!-- Review messages -->
+  <div class="msg-box">
+    🌟 A wonderful place to learn and grow – truly proud to be part of this college!<br>
+    <button class="btn" onclick="copyText('A wonderful place to learn and grow – truly proud to be part of this college!')">📋 Copy</button>
+  </div>
+
+  <div class="msg-box">
+    🌟 Great environment, supportive staff, and so many opportunities to shine.<br>
+    <button class="btn" onclick="copyText('Great environment, supportive staff, and so many opportunities to shine.')">📋 Copy</button>
+  </div>
+
+  <div class="msg-box">
+    🌟 This college has given me knowledge, confidence, and unforgettable memories.<br>
+    <button class="btn" onclick="copyText('This college has given me knowledge, confidence, and unforgettable memories.')">📋 Copy</button>
+  </div>
+
+  <div class="msg-box">
+    🌟 Friendly atmosphere, excellent guidance, and lots of positive energy here!<br>
+    <button class="btn" onclick="copyText('Friendly atmosphere, excellent guidance, and lots of positive energy here!')">📋 Copy</button>
+  </div>
+
+  <div class="msg-box">
+    🌟 Proud to be connected with such an inspiring and dedicated institution.<br>
+    <button class="btn" onclick="copyText('Proud to be connected with such an inspiring and dedicated institution.')">📋 Copy</button>
+  </div>
+
+  <script>
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        alert("✅ Text copied! Now paste it in your review.");
+      });
+    }
+  </script>
+
+</body>
+</html>
